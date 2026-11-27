@@ -190,8 +190,8 @@
     return project.dataset.project || '';
   };
   const projectDates = {
-    en: { mortgage: 'Oct 2026 — Nov 2026', secondlook: 'Nov 2026', traffic: 'Sep 2026', fiam: 'Sep 2026 — Oct 2026', '401k': 'Oct 2026', tesla: 'Sep 2026' },
-    fr: { mortgage: 'Oct. 2026 — Nov. 2026', secondlook: 'Nov. 2026', traffic: 'Sept. 2026', fiam: 'Sept. 2026 — Oct. 2026', '401k': 'Oct. 2026', tesla: 'Sept. 2026' }
+    en: { mortgage: 'Sep 2026 — Nov 2026', secondlook: 'Nov 2026', traffic: 'Sep 2026', fiam: 'Sep 2026 — Oct 2026', '401k': 'Oct 2026', tesla: 'Sep 2026' },
+    fr: { mortgage: 'Sept. 2026 — Nov. 2026', secondlook: 'Nov. 2026', traffic: 'Sept. 2026', fiam: 'Sept. 2026 — Oct. 2026', '401k': 'Oct. 2026', tesla: 'Sept. 2026' }
   };
 
   const orderProjects = (language) => {
