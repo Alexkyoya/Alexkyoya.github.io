@@ -23,11 +23,11 @@
       mapLegend: ['Work / study city', 'Born and raised · Mandarin native', 'Travelled country'],
       aldo: {
         title: 'Return Detective · ALDO retail AI',
-        subtitle: 'McGill Retail GenAI Hackathon (ALDO Group × AWS) · Finalist, team of 5',
+        subtitle: 'McGill Retail GenAI Hackathon (ALDO Group × AWS) · Top 10 of 46 teams, team of 5',
         date: 'Sep 2026 — Oct 2026',
         points: [
-          'Built “Return Detective”: 3 AI agents (Amazon Bedrock, Athena) that flag abnormal return spikes in 2 years of real ALDO data and trace each to a root cause.',
-          'Backtested with a no-look-ahead daily replay: flagged issues a median 40.5 days earlier than a simulated month-end rule (94 cases).',
+          'Built “Return Detective”: 3 AI agents on Amazon Bedrock (with Athena) that screen pseudonymized ALDO return data for unusual return patterns and investigate the dated evidence behind each case.',
+          'Backtested with a no-look-ahead daily replay: flagged issues a median 40.5 days earlier than a simulated month-end rule (94 comparable cases).',
           'Put risk limits in code, not prompts: stock holds, supplier claims and customer outreach need human approval; unverifiable refunds are blocked.'
         ],
         link: 'View pitch deck ↗',
@@ -40,9 +40,10 @@
           subtitle: 'McGill MMA Capstone · Team Lead & Data Analytics Consultant',
           date: '<span>Montreal, QC</span><span>September 2026 — Present</span>',
           points: [
-            'Leading a ~1,000-hour engagement with Rio Tinto’s Data & AI team and four client contacts to replace duplicated, inconsistently governed chatbot initiatives with one reusable Databricks platform.',
-            'Designing a proof-of-concept AI assistant that answers engineers’ and site managers’ questions from approved documents with traceable citations, governed access, and a user feedback loop.',
-            'Building an evaluation module for answer quality, citation quality, and failure cases; documenting a standard architecture and scaling recommendations for other product lines.'
+            'Team lead of 4 and main contact for four client stakeholders; co-wrote the Statement of Work and run bi-weekly client meetings.',
+            'Leading the MCP (Model Context Protocol) feasibility and complexity assessment.',
+            'Designing the evaluation framework: MLflow tracking, LLM-as-judge scoring and expert review.',
+            'Designing the human-in-the-loop feedback loop for the AI assistant proof of concept.'
           ]
         },
         {
@@ -56,8 +57,8 @@
         },
         {
           title: 'Xiaomi France / Paris, France',
-          subtitle: 'Aftersales & Supply Chain Intern',
-          date: 'Jul — Dec 2025',
+          subtitle: 'Supply Chain Analyst Intern',
+          date: 'Jun 2025 — Dec 2025',
           points: [
             'Developed a Python automation script for BOM distribution across Xiaomi HQ, France, and 10+ service stations, reducing turnaround time by 3 days (37%).',
             'Managed Excel-based WIP tracking and daily logistics coordination across French and Spanish partners, cutting average delay from 8 to 3 days (62%).',
@@ -77,10 +78,10 @@
         },
         {
           title: 'HelloRide Global / Singapore',
-          subtitle: 'Marketing Intern',
+          subtitle: 'Marketing Analyst Intern',
           date: 'Jun — Sep 2022',
           points: [
-            'Analyzed competitor strategies and market research to inform content strategy, growing Instagram from 0 to 2,000 followers in 4 months.',
+            'Analyzed competitor strategies and market research to inform content strategy, growing Instagram from 0 to 3,000 followers in 4 months.',
             'Used Excel pivot tables and VLOOKUP to identify market trends and user needs, improving monthly active users by 32%.',
             'Secured a B2B market cooperation partnership with Huttons valued at SGD 100M through Singapore government liaison meetings.'
           ]
@@ -110,11 +111,11 @@
       mapLegend: ['Ville de travail / d’études', 'Né et élevé en Chine · Mandarin maternel', 'Pays visité'],
       aldo: {
         title: 'Return Detective · IA retail pour ALDO',
-        subtitle: 'Hackathon McGill Retail GenAI (ALDO Group × AWS) · Finaliste, équipe de 5',
+        subtitle: 'Hackathon McGill Retail GenAI (ALDO Group × AWS) · Top 10 sur 46 équipes, équipe de 5',
         date: 'Sept. 2026 — Oct. 2026',
         points: [
-          'Conception de « Return Detective » : 3 agents IA (Amazon Bedrock, Athena) qui détectent les pics anormaux de retours sur 2 ans de données réelles d’ALDO et remontent chacun à sa cause racine.',
-          'Backtest par rejeu quotidien sans information future : problèmes signalés en médiane 40,5 jours plus tôt qu’une règle simulée de fin de mois (94 cas).',
+          'Conception de « Return Detective » : 3 agents IA sur Amazon Bedrock (avec Athena) qui analysent les données de retours ALDO pseudonymisées pour repérer les tendances de retour inhabituelles et examiner les preuves datées de chaque cas.',
+          'Backtest par rejeu quotidien sans information future : problèmes signalés en médiane 40,5 jours plus tôt qu’une règle simulée de fin de mois (94 cas comparables).',
           'Limites de risque inscrites dans le code, pas dans les prompts : blocage de stock, réclamations fournisseurs et contact client exigent une approbation humaine ; les remboursements invérifiables sont bloqués.'
         ],
         link: 'Voir la présentation ↗',
@@ -127,9 +128,10 @@
           subtitle: 'Projet intégrateur MMA de McGill · Chef d’équipe & consultant en analytique des données',
           date: '<span>Montréal, QC</span><span>Septembre 2026 — Aujourd’hui</span>',
           points: [
-            'Dirige un mandat d’environ 1 000 heures avec l’équipe Données et IA de Rio Tinto et quatre interlocuteurs afin de remplacer des initiatives de robots conversationnels redondantes et mal gouvernées par une plateforme Databricks réutilisable.',
-            'Conçoit un assistant IA qui répond aux questions des ingénieurs et des responsables de site à partir de documents approuvés, avec des citations traçables, un accès gouverné et une boucle de rétroaction.',
-            'Crée un module d’évaluation de la qualité des réponses, des citations et des cas d’échec ; documente une architecture standard et des recommandations de déploiement pour d’autres gammes de produits.'
+            'Chef d’une équipe de 4 et interlocuteur principal de quatre parties prenantes du client ; a corédigé l’énoncé des travaux (Statement of Work) et anime les rencontres avec le client toutes les deux semaines.',
+            'Pilote l’évaluation de faisabilité et de complexité du MCP (Model Context Protocol).',
+            'Conçoit le cadre d’évaluation : suivi dans MLflow, notation par un LLM juge (LLM-as-judge) et revue par des experts.',
+            'Conçoit la boucle de rétroaction avec intervention humaine (human-in-the-loop) pour la preuve de concept de l’assistant IA.'
           ]
         },
         {
@@ -143,8 +145,8 @@
         },
         {
           title: 'Xiaomi France / Paris, France',
-          subtitle: 'Stagiaire après-vente et chaîne d’approvisionnement',
-          date: 'Juill. — Déc. 2025',
+          subtitle: 'Stagiaire analyste chaîne d’approvisionnement',
+          date: 'Juin 2025 — Déc. 2025',
           points: [
             'Développé un script Python de distribution des nomenclatures entre le siège de Xiaomi, la France et plus de 10 stations de service, réduisant le délai de traitement de 3 jours (37 %).',
             'Géré le suivi Excel des travaux en cours et la coordination logistique quotidienne avec des partenaires français et espagnols, réduisant le délai moyen de 8 à 3 jours (62 %).',
@@ -164,10 +166,10 @@
         },
         {
           title: 'HelloRide Global / Singapour',
-          subtitle: 'Stagiaire en marketing',
+          subtitle: 'Stagiaire analyste marketing',
           date: 'Juin — Sept. 2022',
           points: [
-            'Analysé les stratégies concurrentes et le marché pour orienter la stratégie de contenu ; fait passer Instagram de 0 à 2 000 abonnés en quatre mois.',
+            'Analysé les stratégies concurrentes et le marché pour orienter la stratégie de contenu ; fait passer Instagram de 0 à 3 000 abonnés en quatre mois.',
             'Utilisé les tableaux croisés dynamiques et RECHERCHEV dans Excel pour cerner les tendances et les besoins, augmentant de 32 % les utilisateurs actifs mensuels.',
             'Obtenu un partenariat B2B avec Huttons, d’une valeur de 100 M SGD, grâce à des rencontres avec les autorités singapouriennes.'
           ]
@@ -181,7 +183,7 @@
     if (element) element.innerHTML = html;
   };
 
-  const projectOrder = ['mortgage', 'secondlook', 'traffic', 'fiam', '401k', 'aldo', 'tesla'];
+  const projectOrder = ['mortgage', 'secondlook', 'traffic', 'aldo', 'fiam', '401k', 'tesla'];
   const projectKey = (project) => {
     if (project.classList.contains('latest-mortgage-project')) return 'mortgage';
     if (project.classList.contains('latest-secondlook-project')) return 'secondlook';
